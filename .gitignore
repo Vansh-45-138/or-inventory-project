@@ -1,5 +1,13 @@
+# virtual environment and Python caches
 .venv/
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
-data/*.csv
+
+# operating system files
 .DS_Store
+Thumbs.db
+
+# data (large, and not ours to redistribute) and downloaded papers
+data/*.csv
+reading/*.pdf
